@@ -1,0 +1,96 @@
+body {
+    margin: 0;
+    padding: 25px 35px;
+    background: #000000;
+/*    font-family: Arial, Helvetica, sans-serif; */
+    font-size: 13px;
+    color: #333;
+}
+
+/* Top classification banner */
+#classification {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 20px;
+
+    background: #ffb623;
+    color: rgb(255, 255, 255);
+
+    text-align: center;
+    line-height: 20px;
+    font-size: 12px;
+    font-weight: bold;
+
+    z-index: 100;
+}
+
+/* Fixed-width website container */
+#container {
+    width: 1100px;
+    margin: 0 auto;
+    background: #a8a8a8;
+    border: 2px solid #002486;
+}
+
+/* Website banner */
+#header {
+    height: 110px;
+    background: #000000;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+/* Logo */
+#logo {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    margin-right: 20px;
+}
+
+/* Website name */
+#site-title {
+    text-align: left;
+}
+
+#site-title h1 {
+    margin: 0;
+    color: #ca0000;
+    font-size: 25px;
+}
+
+#site-title p {
+    margin: 5px 0 0;
+    color: #ffffff;
+    font-size: 11px;
+}
+
+/* Navigation bar */
+#navigation {
+    height: 35px;
+    background: #002486;
+    padding-left: 10px;
+}
+
+#navigation a {
+    display: inline-block;
+    padding: 10px 15px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+#navigation a:hover {
+    background: #00095a;
+}
+
+/* Main content */
+#content {
+    padding: 20px;
+    min-height: 500px;
+    color: black;
+}
