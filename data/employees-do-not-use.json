@@ -1,0 +1,238 @@
+
+{
+  "database": "WMD Employee Directory (OUTDATED DO NOT USE)",
+  "version": "3.34a",
+  "last_updated": "2025-11-05",
+  "employees": [
+    {
+      "employee_id": "12344125",
+      "first_name": "Jordan",
+      "last_name": "Reed",
+      "department": "Administration",
+      "job_title": "Office Manager",
+      "email": "jordan.reed@wmd",
+      "hire_date": "2022-03-14",
+      "status": "Active"
+    },
+    {
+      "employee_id": "CLASSIFIED / DELTA",
+      "first_name": "CLASSIFIED / DELTA",
+      "last_name": "CLASSIFIED / DELTA",
+      "department": "CLASSIFIED / DELTA",
+      "job_title": "CLASSIFIED / DELTA",
+      "email": "CLASSIFIED / DELTA",
+      "hire_date": "CLASSIFIED / DELTA",
+      "status": "CLASSIFIED / DELTA"
+    },
+    {
+      "employee_id": "CLASSIFIED / DELTA",
+      "first_name": "CLASSIFIED / DELTA",
+      "last_name": "CLASSIFIED / DELTA",
+      "department": "CLASSIFIED / DELTA",
+      "job_title": "CLASSIFIED / DELTA",
+      "email": "CLASSIFIED / DELTA",
+      "hire_date": "CLASSIFIED / DELTA",
+      "status": "CLASSIFIED / DELTA"
+    },
+    {
+      "employee_id": "CLASSIFIED / DELTA",
+      "first_name": "CLASSIFIED / DELTA",
+      "last_name": "CLASSIFIED / DELTA",
+      "department": "CLASSIFIED / DELTA",
+      "job_title": "CLASSIFIED / DELTA",
+      "email": "CLASSIFIED / DELTA",
+      "hire_date": "CLASSIFIED / DELTA",
+      "status": "CLASSIFIED / DELTA"
+    },
+    {
+      "employee_id": "CLASSIFIED / DELTA",
+      "first_name": "CLASSIFIED / DELTA",
+      "last_name": "CLASSIFIED / DELTA",
+      "department": "CLASSIFIED / DELTA",
+      "job_title": "CLASSIFIED / DELTA",
+      "email": "CLASSIFIED / DELTA",
+      "hire_date": "CLASSIFIED / DELTA",
+      "status": "CLASSIFIED / DELTA"
+    },
+    {
+      "employee_id": "CLASSIFIED / DELTA",
+      "first_name": "CLASSIFIED / DELTA",
+      "last_name": "CLASSIFIED / DELTA",
+      "department": "CLASSIFIED / DELTA",
+      "job_title": "CLASSIFIED / DELTA",
+      "email": "CLASSIFIED / DELTA",
+      "hire_date": "CLASSIFIED / DELTA",
+      "status": "CLASSIFIED / DELTA"
+    },
+    {
+      "employee_id": "CLASSIFIED / DELTA",
+      "first_name": "CLASSIFIED / DELTA",
+      "last_name": "CLASSIFIED / DELTA",
+      "department": "CLASSIFIED / DELTA",
+      "job_title": "CLASSIFIED / DELTA",
+      "email": "CLASSIFIED / DELTA",
+      "hire_date": "CLASSIFIED / DELTA",
+      "status": "CLASSIFIED / DELTA"
+    },
+    {
+      "employee_id": "CLASSIFIED / DELTA",
+      "first_name": "Faith",
+      "last_name": "CLASSIFIED / DELTA",
+      "department": "Records",
+      "job_title": "Records Directory",
+      "email": "CLASSIFIED / DELTA",
+      "hire_date": "CLASSIFIED / DELTA",
+      "status": "Active"
+    },
+    {
+      "employee_id": "3426552",
+      "first_name": "Taylor",
+      "last_name": "Brooks",
+      "department": "Human Resources",
+      "job_title": "HR Coordinator",
+      "email": "taylor.brooks@wmd",
+      "hire_date": "2021-08-02",
+      "status": "Active"
+    },
+    {
+      "employee_id": "6345234",
+      "first_name": "Morgan",
+      "last_name": "Patel",
+      "department": "Information Technology",
+      "job_title": "IT Specialist",
+      "email": "morgan.patel@wmd",
+      "hire_date": "2023-01-09",
+      "status": "Active"
+    },
+    {
+      "employee_id": "CLASSIFIED / DELTA",
+      "first_name": "CLASSIFIED / DELTA",
+      "last_name": "CLASSIFIED / DELTA",
+      "department": "CLASSIFIED / DELTA",
+      "job_title": "CLASSIFIED / DELTA",
+      "email": "CLASSIFIED / DELTA",
+      "hire_date": "CLASSIFIED / DELTA",
+      "status": "CLASSIFIED / DELTA"
+    },
+    {
+      "employee_id": "CLASSIFIED / DELTA",
+      "first_name": "CLASSIFIED / DELTA",
+      "last_name": "CLASSIFIED / DELTA",
+      "department": "CLASSIFIED / DELTA",
+      "job_title": "CLASSIFIED / DELTA",
+      "email": "CLASSIFIED / DELTA",
+      "hire_date": "CLASSIFIED / DELTA",
+      "status": "CLASSIFIED / DELTA"
+    },
+    {
+      "employee_id": "23475467",
+      "first_name": "Casey",
+      "last_name": "Nguyen",
+      "department": "Finance",
+      "job_title": "Accountant",
+      "email": "casey.nguyen@wmd",
+      "hire_date": "2020-11-16",
+      "status": "Active"
+    },
+    {
+      "employee_id": "CLASSIFIED / DELTA",
+      "first_name": "CLASSIFIED / DELTA",
+      "last_name": "CLASSIFIED / DELTA",
+      "department": "CLASSIFIED / DELTA",
+      "job_title": "CLASSIFIED / DELTA",
+      "email": "CLASSIFIED / DELTA",
+      "hire_date": "CLASSIFIED / DELTA",
+      "status": "CLASSIFIED / DELTA"
+    },
+    {
+      "employee_id": "CLASSIFIED / DELTA",
+      "first_name": "CLASSIFIED / DELTA",
+      "last_name": "CLASSIFIED / DELTA",
+      "department": "CLASSIFIED / DELTA",
+      "job_title": "CLASSIFIED / DELTA",
+      "email": "CLASSIFIED / DELTA",
+      "hire_date": "CLASSIFIED / DELTA",
+      "status": "CLASSIFIED / DELTA"
+    },
+    {
+      "employee_id": "CLASSIFIED / DELTA",
+      "first_name": "CLASSIFIED / DELTA",
+      "last_name": "CLASSIFIED / DELTA",
+      "department": "CLASSIFIED / DELTA",
+      "job_title": "CLASSIFIED / DELTA",
+      "email": "CLASSIFIED / DELTA",
+      "hire_date": "CLASSIFIED / DELTA",
+      "status": "CLASSIFIED / DELTA"
+    },
+    {
+      "employee_id": "CLASSIFIED / DELTA",
+      "first_name": "CLASSIFIED / DELTA",
+      "last_name": "CLASSIFIED / DELTA",
+      "department": "CLASSIFIED / DELTA",
+      "job_title": "CLASSIFIED / DELTA",
+      "email": "CLASSIFIED / DELTA",
+      "hire_date": "CLASSIFIED / DELTA",
+      "status": "CLASSIFIED / DELTA"
+    },
+    {
+      "employee_id": "93458546",
+      "first_name": "Riley",
+      "last_name": "Carter",
+      "department": "Operations",
+      "job_title": "Operations Analyst",
+      "email": "riley.carter@wmd",
+      "hire_date": "2024-02-05",
+      "status": "Active"
+    },
+    {
+      "employee_id": "83458",
+      "first_name": "Avery",
+      "last_name": "Flores",
+      "department": "Customer Support",
+      "job_title": "Support Representative",
+      "email": "avery.flores@wmd",
+      "hire_date": "2022-09-26",
+      "status": "Active"
+    },
+    {
+      "employee_id": "3454856",
+      "first_name": "Quinn",
+      "last_name": "Murphy",
+      "department": "Marketing",
+      "job_title": "Marketing Associate",
+      "email": "quinn.murphy@wmd",
+      "hire_date": "2023-06-12",
+      "status": "Active"
+    },
+    {
+      "employee_id": "87235",
+      "first_name": "Drew",
+      "last_name": "Kim",
+      "department": "Research",
+      "job_title": "Research Assistant",
+      "email": "drew.kim@wmd",
+      "hire_date": "2021-04-19",
+      "status": "Inactive"
+    },
+    {
+      "employee_id": "956345",
+      "first_name": "Skyler",
+      "last_name": "James",
+      "department": "Security",
+      "job_title": "Security Coordinator",
+      "email": "skyler.james@wmd",
+      "hire_date": "2024-07-01",
+      "status": "Active"
+    },
+    {
+      "employee_id": "1235622",
+      "first_name": "Jamie",
+      "last_name": "Rivera",
+      "department": "Legal",
+      "job_title": "Legal Assistant",
+      "email": "jamie.rivera@wmd",
+      "hire_date": "2020-02-24",
+      "status": "Active"
+    }
+  ]
+}
